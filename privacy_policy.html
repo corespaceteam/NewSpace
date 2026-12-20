@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for NewSpace, including virtual machine data, device permissions, system image downloads, and deletion.">
+  <meta name="color-scheme" content="light dark">
+  <title>NewSpace Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f7fa;
+      color: #17202b;
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 58rem;
+      margin: 2.5rem auto;
+      padding: 2.5rem;
+      background: #fff;
+      border: 1px solid #dce2e9;
+      border-radius: 12px;
+    }
+    h1, h2 { line-height: 1.3; }
+    h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+    h2 { margin: 2rem 0 0.75rem; font-size: 1.35rem; }
+    p, ul { margin: 0.75rem 0; }
+    li { margin: 0.4rem 0; }
+    a { color: #155bc0; overflow-wrap: anywhere; text-underline-offset: 0.15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .updated { color: #526071; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #dce2e9; }
+    @media (max-width: 640px) {
+      main { margin: 0; padding: 1.25rem; border: 0; border-radius: 0; }
+      h1 { font-size: 1.75rem; }
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #10151c; color: #e5eaf0; }
+      main { background: #171e28; border-color: #364252; }
+      .updated { color: #b2becc; }
+      a { color: #91bcff; }
+      footer { border-color: #364252; }
+    }
+    @media print {
+      body, main { background: #fff; color: #000; }
+      main { max-width: none; margin: 0; padding: 0; border: 0; }
+      a { color: #000; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>NewSpace Privacy Policy</h1>
+    <p class="updated">Last updated on <time datetime="2026-12-20">December 20, 2026</time></p>
+    <p>NewSpace runs Android virtual machines (VMs) on your phone. You can use it without a NewSpace account. This policy explains what stays on your phone, when information leaves it, and how to delete your data.</p>
+  </header>
+
+  <section aria-labelledby="local">
+    <h2 id="local">1. What stays on your phone</h2>
+    <p>NewSpace saves a local copy of each system image (ROM) you import or download. Each VM has its own apps, app data, files, and settings. NewSpace does not automatically upload VM contents to the NewSpace development team.</p>
+    <p>To show which apps you can import, NewSpace checks apps available from your phone’s launcher. It reads details such as names, icons, package names, versions, and sizes locally. When you select an app, NewSpace copies its installation files into the VM. This does not copy your login sessions or private app data from your phone.</p>
+    <p>We do not sell personal information or use your VM contents for advertising.</p>
+  </section>
+
+  <section aria-labelledby="sharing">
+    <h2 id="sharing">2. What you share with a VM</h2>
+    <p>You can change the following settings for each VM. You can also revoke Android permissions for NewSpace in your phone’s settings.</p>
+    <ul>
+      <li><strong>Camera and microphone.</strong> With your permission, apps in the VM can use your phone’s camera and microphone while the VM is visible and the phone is unlocked.</li>
+      <li><strong>Location and motion sensors.</strong> With location permission, the VM can use your approximate location while open. You can separately allow motion sensor readings, such as acceleration and rotation.</li>
+      <li><strong>Clipboard.</strong> When sharing is on, plain text can pass between your phone and the active VM. Sharing pauses when you leave the VM. Turn it off before copying sensitive text.</li>
+    </ul>
+    <p><strong>Files.</strong> You choose the files and folders to transfer between your phone and a VM. Apps in the VM may be able to read files you put in its shared folder.</p>
+    <p><strong>Local network.</strong> Android’s local network permission applies to all VMs. If you enable wireless debugging and pair a computer, it can use Android Debug Bridge (ADB) to run commands and access data in that VM. Pair only with computers you trust.</p>
+  </section>
+
+  <section aria-labelledby="network">
+    <h2 id="network">3. When NewSpace connects to other services</h2>
+    <p><strong>Automatic update checks.</strong> NewSpace periodically checks for updates from the home screen. Our server at new.corespace.cc receives your IP address and the NewSpace version so it can handle the request. The check does not send VM files or your list of installed apps.</p>
+    <p><strong>System image downloads.</strong> If you choose to download a Generic System Image (GSI), Android’s download manager requests it from Google. Google receives your IP address and the name of the requested image. You can also import a ROM from your phone without requesting a download.</p>
+    <p><strong>Software inside a VM.</strong> The ROM, Google Mobile Services (GMS) if included, and apps you install can connect to their own servers and send data they can access. Their providers’ policies apply. Choose ROMs and apps you trust.</p>
+    <p><strong>Optional help.</strong> If you choose to open Gemini for setup help, NewSpace copies an editable question to your clipboard. It may include your phone model, Android version, and setup check results. You decide whether to paste and submit it. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> for details about Google services.</p>
+    <p>If you view this policy on GitHub, the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> applies to your visit.</p>
+  </section>
+
+  <section aria-labelledby="diagnostics">
+    <h2 id="diagnostics">4. Diagnostics and support</h2>
+    <p>NewSpace keeps diagnostic logs on your phone unless you export and share them. They help identify compatibility problems and can include your phone model, system version, hardware capabilities, display settings, memory and battery status, and VM activity. Raw crash files may contain data from the affected app. Review the archive before sharing it.</p>
+    <p>If you contact us, we use your email address, message, and attachments to respond and troubleshoot. We keep them only as long as needed to resolve your request and meet legal obligations, then delete or de-identify them.</p>
+  </section>
+
+  <section aria-labelledby="deletion">
+    <h2 id="deletion">5. How to delete your data</h2>
+    <ul>
+      <li><strong>Delete a VM</strong> to remove its apps, data, settings, and shared folder. Save any files you want to keep first.</li>
+      <li><strong>Delete clones separately.</strong> Each clone starts with a copy of the original VM’s apps, app data, and settings, and an empty shared folder. Deleting the original leaves the clone intact.</li>
+      <li><strong>Remove saved ROMs separately.</strong> Removing an image from NewSpace leaves already installed VMs intact. If you have not started a VM that uses the image yet, you will need to import or download the image again before starting it.</li>
+      <li><strong>Clear NewSpace’s app storage or uninstall it</strong> to remove its local data. Delete original files outside NewSpace, exported logs, and other saved copies separately.</li>
+    </ul>
+    <p>Deleting a VM does not close accounts or erase data held by services you used inside it. Contact those providers to request deletion.</p>
+  </section>
+
+  <section aria-labelledby="security">
+    <h2 id="security">6. Security and policy changes</h2>
+    <p>NewSpace uses Android’s private app storage for VM systems and app data, Android permissions for device access, and HTTPS for update checks and built-in image downloads. No system can guarantee complete security.</p>
+    <p>We will post changes on this page and update the date above. We will provide additional notice and request consent where required.</p>
+  </section>
+
+  <footer aria-labelledby="contact">
+    <h2 id="contact">7. Contact</h2>
+    <p>For privacy questions or to request access, correction, or deletion of information we hold about you, email the NewSpace development team at <a href="mailto:corespaceteam@gmail.com">corespaceteam@gmail.com</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
